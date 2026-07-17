@@ -4,8 +4,7 @@ import CircularGallery from '../design/CircularGallery'
 const circular = () => {
   return (
 
-
-<div style={{ height: '600px', position: 'relative' }}>
+<div style={{ height: '400px', position: 'relative' }}>
   <CircularGallery
     bend={1}
     textColor="#ffffff"

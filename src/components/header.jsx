@@ -1,8 +1,13 @@
 import '../App.css'
 
-const header = () => {
+const header = ({text}) => {
+
   return (
-    <div className='text-center text-white font-bold text-2xl pt-10'>HAPPY 22th MONTHSARY BABY</div>
+    <div className='text-center text-white font-bold text-3xl pt-2 font-playfair tracking-wide'>
+        <h1>{text}</h1>
+        <hr className="mx-auto my-2 w-1/3 border-t-2 border-blue-500" />
+    </div>
+    
   )
 }
 

@@ -3,6 +3,7 @@ import Circular from './components/circular'
 import Header from './components/header'
 import Memories from './components/memories'
 import SpotifyPlayer from './components/SpotifyPlayer'
+import Logs from './components/Logs'
 
 
 import './App.css'
@@ -41,8 +42,14 @@ const App = () => {
 
   {/* Group 3: Gallery */}
   <div className="w-full max-w-sm border border-white/20 rounded-2xl p-4 shadow-[0_0_15px_rgba(255,255,255,0.05)] bg-white/5">
-    <Header text="Gallery"/>
+    <Header text="Memories"/>
     <Circular/>
+  </div>
+
+  {/* Group 4: Relationship Logs */}
+  <div className="w-full max-w-sm border border-white/20 rounded-2xl p-4 shadow-[0_0_15px_rgba(255,255,255,0.05)] bg-white/5">
+    <Header text="Our Journey"/>
+    <Logs />
   </div>
 
 </div>
